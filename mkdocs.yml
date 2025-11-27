@@ -1,0 +1,10 @@
+site_name: Práctica SASP04 – Publicación en GitHub Pages y ampliación colaborativa (ODS)
+
+nav:
+  - Home: index.md
+  - SASP: sostenibilidad.md
+  - ODS: ods4.md
+  - Reflexiones: reflexiones.md
+
+theme: windmill
+language: es
